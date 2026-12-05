@@ -1,7 +1,6 @@
 import pandas as pd
 import sys
 import re
-from sklearn.metrics import classification_report, accuracy_score, confusion_matrix
 from pathlib import Path
 from sklearn.model_selection import train_test_split
 
@@ -20,12 +19,12 @@ POSITIVE_WORDS = {
 
 NEGATIVE_WORDS = {
     'bad', 'awful', 'terrible', 'horrible', 'worst', 'boring', 'dull', 'waste',
-    'rotten', 'hate', 'poor', 'stupid', 'mess', 'flat', 'cliché', 'disappointing',
+    'rotten', 'hate', 'poor', 'stupid', 'mess', 'flat', 'disappointing',
     'annoying', 'cheap', 'fails', 'weak', 'disgusting', 'amateur'
 }
 
 # A függvény kiszámolja a pozitív és negatív szavak számát a kritikákban.
-# Ha több a pozitív mint a negatív, akkor Fresh, egyébként Rotten.
+# Ha több vagy egyenlő a pozitív mint a negatív, akkor Fresh, egyébként Rotten.
 def predict_sentiment_lexicon(text: str) -> int:
     tokens = re.findall(r'\b[a-z]+\b', text.lower())
     positive_count = sum(1 for token in tokens if token in POSITIVE_WORDS)
@@ -40,13 +39,13 @@ def run_lexicon_baseline(data_path: Path = DEFAULT_DATA_PATH) :
     print("Minta adathalmaz betöltése...")
     df = pd.read_csv(data_path)
 
-    #Adatfelosztás indexek alpján
+    #Adatfelosztás indexek alapján
     train_idx, test_idx = train_test_split(df.index, test_size=0.2, random_state=42, stratify=df['label'])
     df_test = df.loc[test_idx]
 
     # Kiértékelés a teszthalmazon
     y_true = df_test['label']
-    y_pred = df_test['review_content'].apply(predict_sentiment_lexicon)
+    y_pred = df_test['review_content'].fillna("").apply(predict_sentiment_lexicon)
     evaluate_predictions(df_test, y_true, y_pred, model_name="LEXICON_BASELINE")
 
 if __name__ == "__main__":

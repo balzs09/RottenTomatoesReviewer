@@ -3,7 +3,6 @@ import sys
 from sklearn.model_selection import train_test_split
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import classification_report, accuracy_score, confusion_matrix
 from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parents[3]
@@ -21,7 +20,10 @@ def train_baseline(data_path: Path = DEFAULT_DATA_PATH):
     y = df['label']
 
     #Tanító és teszt halmaz szétválasztása
-    X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42, stratify=y)
+    train_idx, test_idx = train_test_split(df.index, test_size=0.2, random_state=42, stratify=df['label'])
+    df_train, df_test = df.loc[train_idx], df.loc[test_idx]
+    X_train, y_train = df_train['review_content'].fillna(""), df_train['label']
+    X_test, y_test = df_test['review_content'].fillna(""), df_test['label']
     print(f"Tanító minták: {len(X_train)}, Teszt minták: {len(X_test)}")
 
     #Szövegek számmá alakízása TF-IDF-fel.
@@ -38,10 +40,6 @@ def train_baseline(data_path: Path = DEFAULT_DATA_PATH):
     #A saját class weight által nagyobb súlyt kapnak a ritka "Rotten" kritikák a filmek pozítív eltolódásának megoldásaként.
     model = LogisticRegression(max_iter=1000, random_state=42, class_weight={0: 1.9, 1: 1.0} )
     model.fit(X_train_vec, y_train)
-
-    #Adatfelosztás indexek alpján
-    train_idx, test_idx = train_test_split(df.index, test_size=0.2, random_state=42, stratify=df['label'])
-    df_test = df.loc[test_idx]
 
     # Kiértékelés a teszthalmazon
     y_pred = model.predict(X_test_vec)

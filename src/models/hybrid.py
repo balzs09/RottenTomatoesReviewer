@@ -19,7 +19,7 @@ DEFAULT_TTL_PATH = ROOT_DIR / "data" / "movies_knowledge_graph.ttl"
 
 from src.evaluator.evaluator import evaluate_predictions
 
-#Lokáis RDF tudásgráf betöltése és számszerű jellemzők kinyerése SPARQL-lel.
+#Lokális RDF tudásgráf betöltése és számszerű jellemzők kinyerése SPARQL-lel.
 def load_features_from_ttl(ttl_path: Path) -> pd.DataFrame:
     print(f"Lokális RDF tudásgráf betöltése: {ttl_path}")
     g = Graph()
@@ -27,7 +27,7 @@ def load_features_from_ttl(ttl_path: Path) -> pd.DataFrame:
 
     query = """
     PREFIX ex: <http://example.org/rotten_tomatoes/>
-    SELECT ?rt_link ?dir_pos ?dir_neg ?film_pos ?film_neg ?has_neg 
+    SELECT ?rt_link ?dir_pos ?dir_neg ?film_pos ?film_neg 
            (GROUP_CONCAT(?genre; separator=",") AS ?genres)
     WHERE {
         ?movie ex:rtlink ?rt_link ;
@@ -37,7 +37,7 @@ def load_features_from_ttl(ttl_path: Path) -> pd.DataFrame:
                ex:filmAwardsNeg ?film_neg .
         OPTIONAL { ?movie ex:hasGenre ?genre. } 
     }
-    GROUP BY ?rt_link ?dir_pos ?dir_neg ?film_pos ?film_neg ?has_neg
+    GROUP BY ?rt_link ?dir_pos ?dir_neg ?film_pos ?film_neg 
     """
 
     rows = []
@@ -55,22 +55,13 @@ def load_features_from_ttl(ttl_path: Path) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 def train_hybrid(data_path: Path = DEFAULT_DATA_PATH, ttl_path: Path = DEFAULT_TTL_PATH):
-    print("Adathalmaz betöltése és összekapcsolása")
-    df_rt = pd.read_csv(data_path)
-    df_wiki = load_features_from_ttl(ttl_path)
-    df =pd.merge(df_rt, df_wiki, on="rotten_tomatoes_link", how="inner")
-
-    #Hiányzó értékek kezelése
+    df = load_merged_dataset(data_path, ttl_path)
     num_cols = [
         "director_awards_pos",
         "director_awards_neg",
         "film_awards_pos",
         "film_awards_neg",
     ]
-    df[num_cols] = df[num_cols].fillna(0)
-    df['wikidata_genres'] = df['wikidata_genres'].fillna("")
-    df['review_content'] = df['review_content'].fillna("")
-    print(f"Összekapcsolt minták száma: {len(df)}")
 
     # Index alapú szétválasztás
     train_idx, test_idx = train_test_split(df.index, test_size=0.2, random_state=42, stratify=df['label'])
@@ -80,7 +71,7 @@ def train_hybrid(data_path: Path = DEFAULT_DATA_PATH, ttl_path: Path = DEFAULT_T
     #3 Különálló feature-csoport egyesítése egyetlen mátrixba
     preprocessor = ColumnTransformer(
         transformers=[
-            # 1. Szövehes jellemzők: a kritikák TF-IDF vektorizálása
+            # 1. Szöveges jellemzők: a kritikák TF-IDF vektorizálása
             (
                 "text",
                 TfidfVectorizer(
@@ -99,7 +90,7 @@ def train_hybrid(data_path: Path = DEFAULT_DATA_PATH, ttl_path: Path = DEFAULT_T
                 ]),
                 num_cols
             ),
-            #3. Műfajok: bináris kódolás; a regex egyben tartja a többszavas múfajokat
+            #3. Műfajok: bináris kódolás; a regex egyben tartja a többszavas műfajokat
             (
 
                 "wiki_genres",
@@ -115,7 +106,7 @@ def train_hybrid(data_path: Path = DEFAULT_DATA_PATH, ttl_path: Path = DEFAULT_T
 
     )
 
-    # Pipeline: előfeldolgozás és ugyanaz a LogisticRegression, mint az ml_baseline modellben lévő
+    # Pipeline: előfeldolgozás és LofisticRegression osztályozó (C=4 regularizációval)
     pipeline = Pipeline(
         steps=[
             ("preprocessor", preprocessor),
@@ -248,11 +239,11 @@ def evaluate_group_kfold(df: pd.DataFrame, n_splits: int = 5, C: float = 4.0):
         print(f"\n--- {name} ({n_splits}-fold GroupKFold, C={C}) ---")
         print(f"Pontosság : {np.mean(accs):.2f}% ± {np.std(accs):.2f}%")
         print(f"Film MAE  : {np.mean(maes):.2f}% ± {np.std(maes):.2f}%")
-        print(f"Fold MAE-k: {[round(m, 2) for m in maes]}")
+        print(f"Fold MAE-k: {[round(float(m), 2) for m in maes]}")
 
 if __name__ == "__main__":
     df = load_merged_dataset()
-    #evaluate_group_kfold(df)
     train_hybrid()
+    evaluate_group_kfold(df)
 
 
