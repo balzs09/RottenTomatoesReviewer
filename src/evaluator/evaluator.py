@@ -2,10 +2,10 @@ import pandas as pd
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix, mean_absolute_error
 
 #Kiértékeli a modellt kritika szinten és film szinten aggregálva is.
-def evaluate_predictions(df_eval: pd.DataFrame, y_true, y_pred, model_name: str = "Modell"):
-    #Kritika szintű erdmények
+def evaluate_predictions(df_eval: pd.DataFrame, y_true, y_pred, model_name: str = "Modell", y_proba = None):
+    #Kritika szintű eredmények
     accuracy = accuracy_score(y_true, y_pred)
-    print("\n---  {model_name.upper()} EREDMÉNYEK  ---")
+    print(f"\n---  {model_name.upper()} EREDMÉNYEK  ---")
     print(f"Pontosság: {accuracy * 100:.2f}%\n")
     print("Részletes metrikák:")
     print(classification_report(y_true, y_pred, target_names=['Rotten (0)', 'Fresh (1)']))
@@ -14,7 +14,7 @@ def evaluate_predictions(df_eval: pd.DataFrame, y_true, y_pred, model_name: str 
 
     #Film szintű eredmények
     temp_df = df_eval.copy()
-    temp_df['pred_label'] = y_pred
+    temp_df['pred_label'] = y_proba if y_proba is not None else y_pred
 
     #Prediktált fresh kritikák arányának kiszámítása
     movie_agg = temp_df.groupby('rotten_tomatoes_link').agg(

@@ -54,8 +54,9 @@ def load_features_from_ttl(ttl_path: Path) -> pd.DataFrame:
     print(f"Gráfból kinyert egyedi filmek száma: {len(rows)}")
     return pd.DataFrame(rows)
 
-def train_hybrid(data_path: Path = DEFAULT_DATA_PATH, ttl_path: Path = DEFAULT_TTL_PATH):
-    df = load_merged_dataset(data_path, ttl_path)
+def train_hybrid(data_path: Path = DEFAULT_DATA_PATH, ttl_path: Path = DEFAULT_TTL_PATH, df: pd.DataFrame | None = None):
+    if df is None:
+        df = load_merged_dataset(data_path, ttl_path)
     num_cols = [
         "director_awards_pos",
         "director_awards_neg",

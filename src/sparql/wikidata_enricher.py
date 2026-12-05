@@ -1,7 +1,6 @@
 import sys
 import time
 from pathlib import Path
-import pandas as pd
 from SPARQLWrapper import SPARQLWrapper, JSON
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
@@ -12,12 +11,12 @@ USER_AGENT = "RottenTomatoesHybridML/1.0 (BME VIK Project; nagyadambalazs@edu.bm
 
 
 
-#Entity linking és metaadat kinyerés a Wikidata-ról SPARQLWrapperrrel,
+#Entity linking és metaadat kinyerés a Wikidata-ról SPARQLWrapperrel,
 def fetch_movie_data(movie_title: str, target_year: int) :
     sparql = SPARQLWrapper(WIKIDATA_ENDPOINT,agent=USER_AGENT)
     sparql.setReturnFormat(JSON)
 
-    #Viágpremierek és fesztiválok miatt meg van engedve +-1 év eltérés a paraméterként megadott megjelnési évhez képest.
+    # Viágpremierek és fesztiválok miatt meg van engedve +-1 év eltérés a paraméterként megadott megjelenési évhez képest.
     year_filter = f"FILTER(ABS(?releaseYear - {target_year}) <=1)"
     safe_title = movie_title.replace('"', '\\"')
     print(f"{movie_title} ({target_year}) keresése a Wikidatan.")
@@ -59,8 +58,7 @@ def fetch_movie_data(movie_title: str, target_year: int) :
       OPTIONAL {{
         ?movie wdt:P166 ?negMovieAward. 
         ?negMovieAward rdfs:label ?negMovieAwardLabel .
-        FILTER(LANG(?negMovieAwardLabel) = "en" && CONTAINS(LCASE(?negMovieAwardLabel), "raspberry"))
-        
+        FILTER(LANG(?negMovieAwardLabel) = "en" && CONTAINS(LCASE(?negMovieAwardLabel), "raspberry"))      
       }}
       OPTIONAL {{
         ?movie wdt:P57 ?director.
@@ -92,15 +90,15 @@ def fetch_movie_data(movie_title: str, target_year: int) :
     sparql.setMethod("POST")
     results= None
     last_error = None
-    for attempt in range(5):
+    for attempt in range(8):
         try:
             results = sparql.query().convert()
             break
         except Exception as e:
             last_error = e
-            if attempt < 4:
-                wait = 2 ** (attempt+1)
-                print(f" ! {movie_title} ({target_year}): {e}, újraprobálom {wait} s múlva ({attempt+1}/5) ")
+            if attempt < 7:
+                wait = min(30, 2 ** (attempt+1))
+                print(f" ! {movie_title} ({target_year}): {e}, újrapróbálom {wait} s múlva ({attempt+1}/8) ")
                 time.sleep(wait)
 
     if results is None:
