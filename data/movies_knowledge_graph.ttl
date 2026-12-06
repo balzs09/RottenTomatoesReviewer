@@ -1,0 +1,2165 @@
+@prefix ex: <http://example.org/rotten_tomatoes/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.wikidata.org/entity/Q1117613> a ex:Movie ;
+    rdfs:label "Rachel Getting Married"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 3 ;
+    ex:directorName "Jonathan Demme" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 5 ;
+    ex:hasGenre "comedy film",
+        "drama film",
+        "independent film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/rachel_getting_married" .
+
+<http://www.wikidata.org/entity/Q1164940> a ex:Movie ;
+    rdfs:label "Rabbit Hole"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 1 ;
+    ex:directorName "John Cameron Mitchell" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/rabbit_hole" .
+
+<http://www.wikidata.org/entity/Q116845> a ex:Movie ;
+    rdfs:label "Silver Linings Playbook"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "David O. Russell" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 24 ;
+    ex:hasGenre "American football film",
+        "Christmas film",
+        "comedy film",
+        "drama film",
+        "romantic comedy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/silver_linings_playbook" .
+
+<http://www.wikidata.org/entity/Q125076> a ex:Movie ;
+    rdfs:label "Slumdog Millionaire"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 7 ;
+    ex:directorName "Loveleen Tandan" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 16 ;
+    ex:hasGenre "coming-of-age film",
+        "crime film",
+        "drama film",
+        "romance film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/slumdog_millionaire" .
+
+<http://www.wikidata.org/entity/Q14772351> a ex:Movie ;
+    rdfs:label "Batman v Superman: Dawn of Justice"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Zack Snyder" ;
+    ex:filmAwardsNeg 4 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "crossover fiction",
+        "superhero film" ;
+    ex:hasNegAward 1 ;
+    ex:rtlink "m/batman_v_superman_dawn_of_justice" .
+
+<http://www.wikidata.org/entity/Q159063> a ex:Movie ;
+    rdfs:label "The Reader"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 7 ;
+    ex:directorName "Stephen Daldry" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 12 ;
+    ex:hasGenre "coming-of-age film",
+        "drama film",
+        "prison film",
+        "romance film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/reader" .
+
+<http://www.wikidata.org/entity/Q15929448> a ex:Movie ;
+    rdfs:label "Star Trek Beyond"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Justin Lin" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "LGBTQ-related film",
+        "action film",
+        "adventure film",
+        "science fiction film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/star_trek_beyond" .
+
+<http://www.wikidata.org/entity/Q15973073> a ex:Movie ;
+    rdfs:label "San Andreas"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Brad Peyton" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "disaster film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/san_andreas" .
+
+<http://www.wikidata.org/entity/Q16354843> a ex:Movie ;
+    rdfs:label "Still Alice"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 2 ;
+    ex:directorName "Richard Glatzer" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/still_alice" .
+
+<http://www.wikidata.org/entity/Q16389838> a ex:Movie ;
+    rdfs:label "Spy"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 1 ;
+    ex:directorName "Paul Feig" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action comedy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/spy_2015" .
+
+<http://www.wikidata.org/entity/Q165713> a ex:Movie ;
+    rdfs:label "Star Wars: Episode I – The Phantom Menace"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 12 ;
+    ex:directorName "George Lucas" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "fantasy film",
+        "science fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/star_wars_episode_i_the_phantom_menace" .
+
+<http://www.wikidata.org/entity/Q170035> a ex:Movie ;
+    rdfs:label "Ratatouille"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "Jan Pinkava" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 4 ;
+    ex:hasGenre "buddy film",
+        "comedy drama",
+        "coming-of-age film",
+        "flashback film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/ratatouille" .
+
+<http://www.wikidata.org/entity/Q17021589> a ex:Movie ;
+    rdfs:label "Suffragette"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Sarah Gavron" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/suffragette" .
+
+<http://www.wikidata.org/entity/Q17030810> a ex:Movie ;
+    rdfs:label "Sausage Party"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Greg Tiernan" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "adult animated film",
+        "adventure film",
+        "animated film with LGBT character(s)",
+        "comedy film",
+        "dystopian film",
+        "fantasy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/sausage_party" .
+
+<http://www.wikidata.org/entity/Q171711> a ex:Movie ;
+    rdfs:label "Star Trek Into Darkness"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "J. J. Abrams" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "science fiction action film",
+        "science fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/star_trek_into_darkness" .
+
+<http://www.wikidata.org/entity/Q17183770> a ex:Movie ;
+    rdfs:label "Selma"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 6 ;
+    ex:directorName "Ava DuVernay" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "biographical film",
+        "drama film",
+        "historical film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/selma" .
+
+<http://www.wikidata.org/entity/Q17276718> a ex:Movie ;
+    rdfs:label "Southpaw"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Antoine Fuqua" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "boxing film",
+        "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/southpaw_2015" .
+
+<http://www.wikidata.org/entity/Q17337292> a ex:Movie ;
+    rdfs:label "Sicario"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 10 ;
+    ex:directorName "Denis Villeneuve" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "action film",
+        "crime film",
+        "drama film",
+        "mystery film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/sicario_2015" .
+
+<http://www.wikidata.org/entity/Q1757288> a ex:Movie ;
+    rdfs:label "Mad Max: Fury Road"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 3 ;
+    ex:directorName "George Miller" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 16 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "dystopian film",
+        "post-apocalyptic film",
+        "science fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/mad_max_fury_road" .
+
+<http://www.wikidata.org/entity/Q1768437> a ex:Movie ;
+    rdfs:label "Rush"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 12 ;
+    ex:directorName "Ron Howard" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "action film",
+        "biographical film",
+        "drama film",
+        "sport film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/rush_2013" .
+
+<http://www.wikidata.org/entity/Q179018> a ex:Movie ;
+    rdfs:label "Seabiscuit"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Gary Ross" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "drama film",
+        "sport film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/seabiscuit" .
+
+<http://www.wikidata.org/entity/Q18002795> a ex:Movie ;
+    rdfs:label "The Revenant"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 13 ;
+    ex:directorName "Alejandro González Iñárritu" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 4 ;
+    ex:hasGenre "Western film",
+        "biographical film",
+        "drama film",
+        "survival film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/the_revenant_2015" .
+
+<http://www.wikidata.org/entity/Q181069> a ex:Movie ;
+    rdfs:label "Star Wars: Episode II – Attack of the Clones"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 12 ;
+    ex:directorName "George Lucas" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "epic film",
+        "fantasy film",
+        "science fiction film",
+        "space opera" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/star_wars_episode_ii_attack_of_the_clones" .
+
+<http://www.wikidata.org/entity/Q181540> a ex:Movie ;
+    rdfs:label "Quantum of Solace"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 1 ;
+    ex:directorName "Marc Forster" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "spy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/quantum_of_solace" .
+
+<http://www.wikidata.org/entity/Q18154625> a ex:Movie ;
+    rdfs:label "Straight Outta Compton"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 1 ;
+    ex:directorName "F. Gary Gray" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "biographical film",
+        "crime film",
+        "drama film",
+        "hood film",
+        "musical film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/straight_outta_compton" .
+
+<http://www.wikidata.org/entity/Q182212> a ex:Movie ;
+    rdfs:label "Spider-Man 3"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "Sam Raimi" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "drama film",
+        "science fiction film",
+        "superhero film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/spiderman_3" .
+
+<http://www.wikidata.org/entity/Q182254> a ex:Movie ;
+    rdfs:label "The Simpsons Movie"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "David Silverman" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "comedy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/simpsons_movie" .
+
+<http://www.wikidata.org/entity/Q18342295> a ex:Movie ;
+    rdfs:label "Ricki and the Flash"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 3 ;
+    ex:directorName "Jonathan Demme" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "LGBTQ-related film",
+        "comedy film",
+        "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/ricki_and_the_flash" .
+
+<http://www.wikidata.org/entity/Q18407657> a ex:Movie ;
+    rdfs:label "Captain America: Civil War"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Joe Russo" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 2 ;
+    ex:hasGenre "superhero film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/captain_america_civil_war" .
+
+<http://www.wikidata.org/entity/Q18486021> a ex:Movie ;
+    rdfs:label "Star Wars: Episode VIII – The Last Jedi"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 2 ;
+    ex:directorName "Rian Johnson" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 7 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "fantasy film",
+        "science fiction film",
+        "space opera" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/star_wars_the_last_jedi" .
+
+<http://www.wikidata.org/entity/Q18517638> a ex:Movie ;
+    rdfs:label "Toy Story 4"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Josh Cooley" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 2 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "children's film",
+        "comedy film",
+        "fantasy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/toy_story_4" .
+
+<http://www.wikidata.org/entity/Q18602670> a ex:Movie ;
+    rdfs:label "Spectre"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 10 ;
+    ex:directorName "Sam Mendes" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "spy film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/spectre_2015" .
+
+<http://www.wikidata.org/entity/Q18604504> a ex:Movie ;
+    rdfs:label "Suicide Squad"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "David Ayer" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 2 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "fantasy film",
+        "prison film",
+        "science fiction film",
+        "superhero film",
+        "vigilante film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/suicide_squad_2016" .
+
+<http://www.wikidata.org/entity/Q18703032> a ex:Movie ;
+    rdfs:label "Room"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Lenny Abrahamson" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 2 ;
+    ex:hasGenre "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/room_2015" .
+
+<http://www.wikidata.org/entity/Q18754959> a ex:Movie ;
+    rdfs:label "Steve Jobs"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 7 ;
+    ex:directorName "Danny Boyle" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "biographical film",
+        "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/steve_jobs_2015" .
+
+<http://www.wikidata.org/entity/Q18811634> a ex:Movie ;
+    rdfs:label "Silence"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 36 ;
+    ex:directorName "Martin Scorsese" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "drama film",
+        "historical film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/silence_2017" .
+
+<http://www.wikidata.org/entity/Q190145> a ex:Movie ;
+    rdfs:label "Spider-Man 2"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "Sam Raimi" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "action film",
+        "drama film",
+        "science fiction film",
+        "superhero film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/spiderman_2" .
+
+<http://www.wikidata.org/entity/Q192115> a ex:Movie ;
+    rdfs:label "Sin City"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 36 ;
+    ex:directorName "Robert Rodriguez" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "anthology film",
+        "crime drama film",
+        "crime film",
+        "crime thriller film",
+        "drama film",
+        "film noir",
+        "gangster film",
+        "mystery film",
+        "neo-noir",
+        "thriller film",
+        "vigilante film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/sin_city" .
+
+<http://www.wikidata.org/entity/Q192686> a ex:Movie ;
+    rdfs:label "Prometheus"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 8 ;
+    ex:directorName "Ridley Scott" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "horror film",
+        "monster film",
+        "religious horror",
+        "science fiction action film",
+        "science fiction film",
+        "science fiction horror film",
+        "suspense film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/prometheus_2012" .
+
+<http://www.wikidata.org/entity/Q19315473> a ex:Movie ;
+    rdfs:label "Snowden"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 26 ;
+    ex:directorName "Oliver Stone" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "biographical film",
+        "drama film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/snowden" .
+
+<http://www.wikidata.org/entity/Q19590955> a ex:Movie ;
+    rdfs:label "Rogue One"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Gareth Edwards" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 6 ;
+    ex:hasGenre "action film",
+        "fantasy film",
+        "science fiction film",
+        "space opera",
+        "war film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/rogue_one_a_star_wars_story" .
+
+<http://www.wikidata.org/entity/Q19816400> a ex:Movie ;
+    rdfs:label "Son of Saul"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 2 ;
+    ex:directorName "László Nemes" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 12 ;
+    ex:hasGenre "drama film",
+        "war film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/son_of_saul" .
+
+<http://www.wikidata.org/entity/Q20001199> a ex:Movie ;
+    rdfs:label "Guardians of the Galaxy Vol. 2"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "James Gunn" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "adventure film",
+        "comedy film",
+        "science fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/guardians_of_the_galaxy_vol_2" .
+
+<http://www.wikidata.org/entity/Q200396> a ex:Movie ;
+    rdfs:label "Sherlock Holmes"@en ;
+    ex:directorAwardsNeg 2 ;
+    ex:directorAwardsPos 1 ;
+    ex:directorName "Guy Ritchie" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "buddy cop film",
+        "crime thriller film",
+        "mystery film" ;
+    ex:hasNegAward 1 ;
+    ex:rtlink "m/sherlock_holmes_2009" .
+
+<http://www.wikidata.org/entity/Q20382729> a ex:Movie ;
+    rdfs:label "Arrival"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 10 ;
+    ex:directorName "Denis Villeneuve" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 4 ;
+    ex:hasGenre "drama film",
+        "mystery film",
+        "science fiction film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/arrival_2016" .
+
+<http://www.wikidata.org/entity/Q20430699> a ex:Movie ;
+    rdfs:label "Alien: Covenant"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 8 ;
+    ex:directorName "Ridley Scott" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "drama film",
+        "horror film",
+        "monster film",
+        "science fiction action film",
+        "science fiction film",
+        "science fiction horror film",
+        "suspense film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/alien_covenant" .
+
+<http://www.wikidata.org/entity/Q20501835> a ex:Movie ;
+    rdfs:label "Justice League"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Zack Snyder" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "fantasy film",
+        "science fiction action film",
+        "science fiction film",
+        "superhero film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/justice_league_2017" .
+
+<http://www.wikidata.org/entity/Q20502242> a ex:Movie ;
+    rdfs:label "Wonder Woman"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 1 ;
+    ex:directorName "Patty Jenkins" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 8 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "drama film",
+        "fantasy film",
+        "superhero film",
+        "war film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/wonder_woman_2017" .
+
+<http://www.wikidata.org/entity/Q208131> a ex:Movie ;
+    rdfs:label "Shrek Forever After"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Mike Mitchell" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "children's film",
+        "cinematic fairy tale",
+        "comedy film",
+        "fantasy comedy",
+        "fantasy film",
+        "flashback film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/shrek_forever_after" .
+
+<http://www.wikidata.org/entity/Q20856802> a ex:Movie ;
+    rdfs:label "La La Land"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 3 ;
+    ex:directorName "Damien Chazelle" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 13 ;
+    ex:hasGenre "comedy drama",
+        "comedy film",
+        "dance film",
+        "drama film",
+        "musical film",
+        "romance film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/la_la_land" .
+
+<http://www.wikidata.org/entity/Q20977110> a ex:Movie ;
+    rdfs:label "Star Wars: Episode IX – The Rise of Skywalker"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "J. J. Abrams" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "fantasy film",
+        "space opera" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/star_wars_the_rise_of_skywalker" .
+
+<http://www.wikidata.org/entity/Q21062112> a ex:Movie ;
+    rdfs:label "Sully"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 22 ;
+    ex:directorName "Clint Eastwood" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "biographical film",
+        "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/sully" .
+
+<http://www.wikidata.org/entity/Q212804> a ex:Movie ;
+    rdfs:label "The Ring"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 3 ;
+    ex:directorName "Gore Verbinski" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "ghost film",
+        "horror film",
+        "mystery film",
+        "psychological horror fiction",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/ring" .
+
+<http://www.wikidata.org/entity/Q213081> a ex:Movie ;
+    rdfs:label "Star Trek"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "J. J. Abrams" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 6 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "drama film",
+        "science fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/star_trek_11" .
+
+<http://www.wikidata.org/entity/Q21500755> a ex:Movie ;
+    rdfs:label "Blade Runner 2049"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 10 ;
+    ex:directorName "Denis Villeneuve" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 3 ;
+    ex:hasGenre "action film",
+        "cyberpunk",
+        "drama film",
+        "dystopian film",
+        "mystery film",
+        "neo-noir",
+        "science fiction film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/blade_runner_2049" .
+
+<http://www.wikidata.org/entity/Q21819857> a ex:Movie ;
+    rdfs:label "Sing Street"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "John Carney" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "comedy drama",
+        "coming-of-age film",
+        "drama film",
+        "musical film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/sing_street" .
+
+<http://www.wikidata.org/entity/Q21869840> a ex:Movie ;
+    rdfs:label "Split"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "M. Night Shyamalan" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "crime drama film",
+        "crime film",
+        "crime thriller film",
+        "drama film",
+        "fantasy film",
+        "horror film",
+        "mystery film",
+        "psychological horror film",
+        "psychological thriller film",
+        "science fiction film",
+        "science fiction horror film",
+        "suspense film",
+        "teen film",
+        "teen horror film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/split_2017" .
+
+<http://www.wikidata.org/entity/Q21877685> a ex:Movie ;
+    rdfs:label "Jurassic World: Fallen Kingdom"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "J. A. Bayona" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "science fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/jurassic_world_fallen_kingdom" .
+
+<http://www.wikidata.org/entity/Q21935651> a ex:Movie ;
+    rdfs:label "Dunkirk"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 12 ;
+    ex:directorName "Christopher Nolan" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 4 ;
+    ex:hasGenre "drama film",
+        "historical film",
+        "war film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/dunkirk_2017" .
+
+<http://www.wikidata.org/entity/Q22000542> a ex:Movie ;
+    rdfs:label "Ready Player One"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 62 ;
+    ex:directorName "Steven Spielberg" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "cyberpunk",
+        "dystopian film",
+        "science fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/ready_player_one" .
+
+<http://www.wikidata.org/entity/Q22001133> a ex:Movie ;
+    rdfs:label "The Favourite"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 5 ;
+    ex:directorName "Yorgos Lanthimos" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 12 ;
+    ex:hasGenre "LGBTQ-related film",
+        "biographical film",
+        "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/the_favourite_2018" .
+
+<http://www.wikidata.org/entity/Q223367> a ex:Movie ;
+    rdfs:label "The Queen"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 5 ;
+    ex:directorName "Stephen Frears" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 44 ;
+    ex:hasGenre "biographical film",
+        "docudrama",
+        "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/queen" .
+
+<http://www.wikidata.org/entity/Q223559> a ex:Movie ;
+    rdfs:label "Robin Hood"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 8 ;
+    ex:directorName "Ridley Scott" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "drama film",
+        "epic film",
+        "medieval film",
+        "swashbuckler film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/robin_hood_2010" .
+
+<http://www.wikidata.org/entity/Q22432> a ex:Movie ;
+    rdfs:label "Signs"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "M. Night Shyamalan" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "alien invasion",
+        "fantasy film",
+        "horror film",
+        "monster film",
+        "mystery film",
+        "psychological drama film",
+        "psychological horror film",
+        "psychological thriller film",
+        "religious horror",
+        "science fiction film",
+        "science fiction horror film",
+        "speculative fiction film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/signs" .
+
+<http://www.wikidata.org/entity/Q22665878> a ex:Movie ;
+    rdfs:label "Thor: Ragnarok"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 8 ;
+    ex:directorName "Taika Waititi" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "comedy film",
+        "fantasy film",
+        "science fiction film",
+        "superhero film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/thor_ragnarok_2017" .
+
+<http://www.wikidata.org/entity/Q22957393> a ex:Movie ;
+    rdfs:label "Ant-Man and the Wasp"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Peyton Reed" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "comedy film",
+        "science fiction film",
+        "superhero film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/ant_man_and_the_wasp" .
+
+<http://www.wikidata.org/entity/Q23010088> a ex:Movie ;
+    rdfs:label "Spider-Man: Homecoming"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Jon Watts" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "superhero film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/spider_man_homecoming" .
+
+<http://www.wikidata.org/entity/Q23685878> a ex:Movie ;
+    rdfs:label "Shazam!"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "David F. Sandberg" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "Christmas film",
+        "action film",
+        "comedy film",
+        "fantasy film",
+        "superhero film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/shazam" .
+
+<http://www.wikidata.org/entity/Q23780734> a ex:Movie ;
+    rdfs:label "Black Panther"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 8 ;
+    ex:directorName "Ryan Coogler" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 4 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "science fiction film",
+        "superhero film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/black_panther_2018" .
+
+<http://www.wikidata.org/entity/Q23780914> a ex:Movie ;
+    rdfs:label "Avengers: Infinity War"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Joe Russo" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "science fiction film",
+        "superhero film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/avengers_infinity_war" .
+
+<http://www.wikidata.org/entity/Q23781129> a ex:Movie ;
+    rdfs:label "Captain Marvel"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Anna Boden" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "science fiction film",
+        "superhero film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/captain_marvel" .
+
+<http://www.wikidata.org/entity/Q23781155> a ex:Movie ;
+    rdfs:label "Avengers: Endgame"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Joe Russo" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 3 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "superhero film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/avengers_endgame" .
+
+<http://www.wikidata.org/entity/Q24053263> a ex:Movie ;
+    rdfs:label "Logan"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "James Mangold" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "action film",
+        "drama film",
+        "dystopian film",
+        "science fiction film",
+        "superhero film",
+        "survival film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/logan_2017" .
+
+<http://www.wikidata.org/entity/Q24053277> a ex:Movie ;
+    rdfs:label "Three Billboards Outside Ebbing, Missouri"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "Martin McDonagh" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 4 ;
+    ex:hasGenre "black comedy film",
+        "crime film",
+        "drama film",
+        "mystery film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/three_billboards_outside_ebbing_missouri" .
+
+<http://www.wikidata.org/entity/Q243643> a ex:Movie ;
+    rdfs:label "Sherlock Holmes: A Game of Shadows"@en ;
+    ex:directorAwardsNeg 2 ;
+    ex:directorAwardsPos 1 ;
+    ex:directorName "Guy Ritchie" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "crime thriller film",
+        "mystery film",
+        "steampunk film" ;
+    ex:hasNegAward 1 ;
+    ex:rtlink "m/sherlock_holmes_a_game_of_shadows" .
+
+<http://www.wikidata.org/entity/Q243983> a ex:Movie ;
+    rdfs:label "Rise of the Planet of the Apes"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Rupert Wyatt" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 3 ;
+    ex:hasGenre "action film",
+        "drama film",
+        "dystopian film",
+        "science fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/rise_of_the_planet_of_the_apes" .
+
+<http://www.wikidata.org/entity/Q245172> a ex:Movie ;
+    rdfs:label "Prince of Persia: The Sands of Time"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 2 ;
+    ex:directorName "Mike Newell" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "fantasy film",
+        "swashbuckler film",
+        "sword-and-sandal film",
+        "time-travel film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/prince_of_persia_sands_of_time" .
+
+<http://www.wikidata.org/entity/Q24806681> a ex:Movie ;
+    rdfs:label "Snatched"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Jonathan Levine" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action comedy film",
+        "action film",
+        "comedy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/snatched_2017" .
+
+<http://www.wikidata.org/entity/Q25167044> a ex:Movie ;
+    rdfs:label "Ralph Breaks the Internet"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 3 ;
+    ex:directorName "Phil Johnston" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "comedy film",
+        "family film",
+        "fantasy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/ralph_breaks_the_internet" .
+
+<http://www.wikidata.org/entity/Q25431158> a ex:Movie ;
+    rdfs:label "Deadpool 2"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 1 ;
+    ex:directorName "David Leitch" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "LGBTQ-related film",
+        "black comedy film",
+        "superhero film",
+        "time-travel film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/deadpool_2" .
+
+<http://www.wikidata.org/entity/Q25646568> a ex:Movie ;
+    rdfs:label "Suburbicon"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 14 ;
+    ex:directorName "George Clooney" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "crime thriller film",
+        "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/suburbicon" .
+
+<http://www.wikidata.org/entity/Q261759> a ex:Movie ;
+    rdfs:label "Real Steel"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Shawn Levy" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "boxing film",
+        "drama film",
+        "mecha",
+        "science fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/real_steel" .
+
+<http://www.wikidata.org/entity/Q266209> a ex:Movie ;
+    rdfs:label "Source Code"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 2 ;
+    ex:directorName "Duncan Jones" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "drama film",
+        "mystery film",
+        "science fiction film",
+        "speculative fiction film",
+        "thriller film",
+        "time-travel film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/source_code" .
+
+<http://www.wikidata.org/entity/Q26698156> a ex:Movie ;
+    rdfs:label "The Shape of Water"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 15 ;
+    ex:directorName "Guillermo del Toro" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 6 ;
+    ex:hasGenre "drama film",
+        "fantasy film",
+        "magic realist film",
+        "melodrama",
+        "romance film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/the_shape_of_water_2017" .
+
+<http://www.wikidata.org/entity/Q269331> a ex:Movie ;
+    rdfs:label "Precious"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 5 ;
+    ex:directorName "Lee Daniels" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 3 ;
+    ex:hasGenre "LGBTQ-related film",
+        "drama film",
+        "teen film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/precious" .
+
+<http://www.wikidata.org/entity/Q27038847> a ex:Movie ;
+    rdfs:label "Solo: A Star Wars Story"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 12 ;
+    ex:directorName "Ron Howard" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "fantasy film",
+        "science fiction film",
+        "space Western",
+        "speculative fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/solo_a_star_wars_story" .
+
+<http://www.wikidata.org/entity/Q275432> a ex:Movie ;
+    rdfs:label "Rango"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 3 ;
+    ex:directorName "Gore Verbinski" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 3 ;
+    ex:hasGenre "Western film",
+        "adventure film",
+        "children's film",
+        "comedy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/rango" .
+
+<http://www.wikidata.org/entity/Q276299> a ex:Movie ;
+    rdfs:label "Revolutionary Road"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 10 ;
+    ex:directorName "Sam Mendes" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "drama film",
+        "romance film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/revolutionary_road" .
+
+<http://www.wikidata.org/entity/Q27894574> a ex:Movie ;
+    rdfs:label "Bohemian Rhapsody"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 3 ;
+    ex:directorName "Bryan Singer" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 9 ;
+    ex:hasGenre "LGBTQ-related film",
+        "biographical film",
+        "drama film",
+        "musical film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/bohemian_rhapsody" .
+
+<http://www.wikidata.org/entity/Q27921157> a ex:Movie ;
+    rdfs:label "Sicario: Day of the Soldado"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 2 ;
+    ex:directorName "Stefano Sollima" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "crime film",
+        "drama film",
+        "mystery film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/sicario_day_of_the_soldado" .
+
+<http://www.wikidata.org/entity/Q27959455> a ex:Movie ;
+    rdfs:label "Roma"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 15 ;
+    ex:directorName "Alfonso Cuarón" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 12 ;
+    ex:hasGenre "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/roma_2018" .
+
+<http://www.wikidata.org/entity/Q27985819> a ex:Movie ;
+    rdfs:label "Spider-Man: Far From Home"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Jon Watts" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "science fiction film",
+        "speculative fiction film",
+        "superhero film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/spider_man_far_from_home" .
+
+<http://www.wikidata.org/entity/Q28173075> a ex:Movie ;
+    rdfs:label "Red Sparrow"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 2 ;
+    ex:directorName "Francis Lawrence" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "spy film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/red_sparrow" .
+
+<http://www.wikidata.org/entity/Q29057443> a ex:Movie ;
+    rdfs:label "The Irishman"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 36 ;
+    ex:directorName "Martin Scorsese" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 3 ;
+    ex:hasGenre "biographical film",
+        "crime drama film",
+        "crime film",
+        "crime thriller film",
+        "drama film",
+        "epic film",
+        "gangster film",
+        "historical drama film",
+        "historical film",
+        "period drama film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/the_irishman" .
+
+<http://www.wikidata.org/entity/Q29163736> a ex:Movie ;
+    rdfs:label "Widows"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 9 ;
+    ex:directorName "Steve McQueen" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "crime film",
+        "drama film",
+        "heist film",
+        "mystery film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/widows_2018" .
+
+<http://www.wikidata.org/entity/Q29261993> a ex:Movie ;
+    rdfs:label "Mission: Impossible – Fallout"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 3 ;
+    ex:directorName "Christopher McQuarrie" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "spy film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/mission_impossible_fallout" .
+
+<http://www.wikidata.org/entity/Q29470162> a ex:Movie ;
+    rdfs:label "Rampage"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Brad Peyton" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "science fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/rampage_2018" .
+
+<http://www.wikidata.org/entity/Q29588607> a ex:Movie ;
+    rdfs:label "Spider-Man: Into the Spider-Verse"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 1 ;
+    ex:directorName "Bob Persichetti" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 5 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "comedy film",
+        "drama film",
+        "science fiction film",
+        "superhero film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/spider_man_into_the_spider_verse" .
+
+<http://www.wikidata.org/entity/Q29906232> a ex:Movie ;
+    rdfs:label "Sonic the Hedgehog"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Jeff Fowler" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "comedy film",
+        "family film",
+        "fantasy film",
+        "science fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/sonic_the_hedgehog_2020" .
+
+<http://www.wikidata.org/entity/Q30203425> a ex:Movie ;
+    rdfs:label "The Post"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 62 ;
+    ex:directorName "Steven Spielberg" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 2 ;
+    ex:hasGenre "biographical film",
+        "drama film",
+        "historical film",
+        "political thriller",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/the_post" .
+
+<http://www.wikidata.org/entity/Q312078> a ex:Movie ;
+    rdfs:label "Speed Racer"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 1 ;
+    ex:directorName "Lana Wachowski" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "comedy film",
+        "sport film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/speed_racer" .
+
+<http://www.wikidata.org/entity/Q32067450> a ex:Movie ;
+    rdfs:label "Sorry to Bother You"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Boots Riley" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "comedy film",
+        "fantasy film",
+        "science fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/sorry_to_bother_you_2018" .
+
+<http://www.wikidata.org/entity/Q3286391> a ex:Movie ;
+    rdfs:label "A Star Is Born"@en ;
+    ex:directorAwardsNeg 1 ;
+    ex:directorAwardsPos 5 ;
+    ex:directorName "Bradley Cooper" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 4 ;
+    ex:hasGenre "musical film",
+        "romance film",
+        "romantic drama" ;
+    ex:hasNegAward 1 ;
+    ex:rtlink "m/a_star_is_born_2018" .
+
+<http://www.wikidata.org/entity/Q334763> a ex:Movie ;
+    rdfs:label "Side Effects"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 14 ;
+    ex:directorName "Steven Soderbergh" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "LGBTQ-related film",
+        "crime film",
+        "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/side_effects_2013" .
+
+<http://www.wikidata.org/entity/Q3404003> a ex:Movie ;
+    rdfs:label "Prisoners"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 10 ;
+    ex:directorName "Denis Villeneuve" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "crime film",
+        "drama film",
+        "vigilante film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/prisoners_2013" .
+
+<http://www.wikidata.org/entity/Q3474574> a ex:Movie ;
+    rdfs:label "Saving Mr. Banks"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "John Lee Hancock" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "biographical film",
+        "drama film",
+        "flashback film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/saving_mr_banks_2013" .
+
+<http://www.wikidata.org/entity/Q37447062> a ex:Movie ;
+    rdfs:label "Skyscraper"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Rawson Marshall Thurber" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "action thriller",
+        "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/skyscraper_2018" .
+
+<http://www.wikidata.org/entity/Q379877> a ex:Movie ;
+    rdfs:label "Super 8"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "J. J. Abrams" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "horror film",
+        "monster film",
+        "mystery film",
+        "science fiction film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/super_8" .
+
+<http://www.wikidata.org/entity/Q382882> a ex:Movie ;
+    rdfs:label "Sicko"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 6 ;
+    ex:directorName "Michael Moore" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "documentary film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/sicko" .
+
+<http://www.wikidata.org/entity/Q42051> a ex:Movie ;
+    rdfs:label "Star Wars: Episode III – Revenge of the Sith"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 12 ;
+    ex:directorName "George Lucas" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 2 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "dystopian film",
+        "epic film",
+        "fantasy film",
+        "science fiction film",
+        "space opera" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/star_wars_episode_iii_revenge_of_the_sith" .
+
+<http://www.wikidata.org/entity/Q42708010> a ex:Movie ;
+    rdfs:label "First Man"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 3 ;
+    ex:directorName "Damien Chazelle" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "biographical film",
+        "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/first_man" .
+
+<http://www.wikidata.org/entity/Q42759035> a ex:Movie ;
+    rdfs:label "Joker"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Todd Phillips" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 3 ;
+    ex:hasGenre "crime film",
+        "drama film",
+        "psychological thriller film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/joker_2019" .
+
+<http://www.wikidata.org/entity/Q43370948> a ex:Movie ;
+    rdfs:label "BlacKkKlansman"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 10 ;
+    ex:directorName "Spike Lee" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "biographical film",
+        "crime film",
+        "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/blackkklansman" .
+
+<http://www.wikidata.org/entity/Q46551> a ex:Movie ;
+    rdfs:label "The Prestige"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 12 ;
+    ex:directorName "Christopher Nolan" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "drama film",
+        "fantasy film",
+        "magic realist film",
+        "mystery film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/prestige" .
+
+<http://www.wikidata.org/entity/Q468033> a ex:Movie ;
+    rdfs:label "Road to Perdition"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 10 ;
+    ex:directorName "Sam Mendes" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 3 ;
+    ex:hasGenre "coming-of-age film",
+        "crime film",
+        "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/road_to_perdition" .
+
+<http://www.wikidata.org/entity/Q47300912> a ex:Movie ;
+    rdfs:label "Once Upon a Time in Hollywood"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 23 ;
+    ex:directorName "Quentin Tarantino" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 3 ;
+    ex:hasGenre "alternate history",
+        "alternate history film",
+        "black comedy film",
+        "comedy drama",
+        "comedy film",
+        "crime film",
+        "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/once_upon_a_time_in_hollywood" .
+
+<http://www.wikidata.org/entity/Q483815> a ex:Movie ;
+    rdfs:label "Shrek"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 2 ;
+    ex:directorName "Vicky Jenson" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 4 ;
+    ex:hasGenre "adventure film",
+        "buddy film",
+        "cinematic fairy tale",
+        "fantasy comedy",
+        "fantasy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/shrek" .
+
+<http://www.wikidata.org/entity/Q484442> a ex:Movie ;
+    rdfs:label "Spider-Man"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "Sam Raimi" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "coming-of-age film",
+        "drama film",
+        "science fiction film",
+        "superhero film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/spiderman" .
+
+<http://www.wikidata.org/entity/Q485983> a ex:Movie ;
+    rdfs:label "Shrek 2"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 2 ;
+    ex:directorName "Conrad Vernon" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "cinematic fairy tale",
+        "comedy film",
+        "family film",
+        "fantasy comedy",
+        "fantasy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/shrek_2" .
+
+<http://www.wikidata.org/entity/Q486588> a ex:Movie ;
+    rdfs:label "Shrek the Third"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 1 ;
+    ex:directorName "Raman Hui" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "cinematic fairy tale",
+        "fantasy comedy",
+        "fantasy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/shrek_3" .
+
+<http://www.wikidata.org/entity/Q48674419> a ex:Movie ;
+    rdfs:label "Searching"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Aneesh Chaganty" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "drama film",
+        "mystery film",
+        "psychological thriller",
+        "screenlife" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/searching_2018" .
+
+<http://www.wikidata.org/entity/Q487271> a ex:Movie ;
+    rdfs:label "Stoker"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 10 ;
+    ex:directorName "Park Chan-wook" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "coming-of-age film",
+        "drama film",
+        "mystery film",
+        "teen film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/stoker_2013" .
+
+<http://www.wikidata.org/entity/Q48765577> a ex:Movie ;
+    rdfs:label "Shoplifters"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 8 ;
+    ex:directorName "Hirokazu Kore-eda" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 2 ;
+    ex:hasGenre "drama film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/shoplifters" .
+
+<http://www.wikidata.org/entity/Q492908> a ex:Movie ;
+    rdfs:label "Snowpiercer"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 7 ;
+    ex:directorName "Bong Joon-ho" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "drama film",
+        "dystopian film",
+        "post-apocalyptic film",
+        "science fiction film",
+        "steampunk film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/snowpiercer" .
+
+<http://www.wikidata.org/entity/Q4941> a ex:Movie ;
+    rdfs:label "Skyfall"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 10 ;
+    ex:directorName "Sam Mendes" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "action film",
+        "action thriller",
+        "spy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/skyfall" .
+
+<http://www.wikidata.org/entity/Q55634129> a ex:Movie ;
+    rdfs:label "Stuber"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Michael Dowse" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "comedy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/stuber" .
+
+<http://www.wikidata.org/entity/Q55934795> a ex:Movie ;
+    rdfs:label "Rocketman"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 1 ;
+    ex:directorName "Dexter Fletcher" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "LGBTQ-related film",
+        "biographical film",
+        "drama film",
+        "musical comedy",
+        "musical film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/rocketman_2019" .
+
+<http://www.wikidata.org/entity/Q56000996> a ex:Movie ;
+    rdfs:label "Us"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "Jordan Peele" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "horror film",
+        "psychological horror fiction",
+        "science fiction film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/us_2019" .
+
+<http://www.wikidata.org/entity/Q56274092> a ex:Movie ;
+    rdfs:label "Scary Stories to Tell in the Dark"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "André Øvredal" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "ghost film",
+        "horror film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/scary_stories_to_tell_in_the_dark" .
+
+<http://www.wikidata.org/entity/Q56274109> a ex:Movie ;
+    rdfs:label "Shirley"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Josephine Decker" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "biographical film",
+        "drama film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/shirley_2020" .
+
+<http://www.wikidata.org/entity/Q57177410> a ex:Movie ;
+    rdfs:label "Birds of Prey"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 1 ;
+    ex:directorName "Cathy Yan" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "black comedy film",
+        "crime film",
+        "superhero film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/birds_of_prey_2020" .
+
+<http://www.wikidata.org/entity/Q57982486> a ex:Movie ;
+    rdfs:label "Knives Out"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 2 ;
+    ex:directorName "Rian Johnson" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "comedy film",
+        "crime film",
+        "drama film",
+        "mystery film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/knives_out" .
+
+<http://www.wikidata.org/entity/Q58815115> a ex:Movie ;
+    rdfs:label "Ready or Not"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Tyler Gillett" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "black comedy film",
+        "horror film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/ready_or_not_2019" .
+
+<http://www.wikidata.org/entity/Q59610> a ex:Movie ;
+    rdfs:label "Seven Psychopaths"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "Martin McDonagh" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "comedy film",
+        "crime film",
+        "drama film",
+        "mystery film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/seven_psychopaths" .
+
+<http://www.wikidata.org/entity/Q6074> a ex:Movie ;
+    rdfs:label "Star Wars: Episode VII – The Force Awakens"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 4 ;
+    ex:directorName "J. J. Abrams" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 18 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "fantasy film",
+        "science fiction film",
+        "space opera",
+        "speculative fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/star_wars_episode_vii_the_force_awakens" .
+
+<http://www.wikidata.org/entity/Q61448040> a ex:Movie ;
+    rdfs:label "Parasite"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 7 ;
+    ex:directorName "Bong Joon-ho" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 14 ;
+    ex:hasGenre "black comedy",
+        "comedy drama",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/parasite_2019" .
+
+<http://www.wikidata.org/entity/Q621587> a ex:Movie ;
+    rdfs:label "Sucker Punch"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Zack Snyder" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "fantasy film",
+        "girls with guns",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/sucker_punch_2011" .
+
+<http://www.wikidata.org/entity/Q624603> a ex:Movie ;
+    rdfs:label "Snow White and the Huntsman"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Rupert Sanders" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "cinematic fairy tale",
+        "drama film",
+        "fantasy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/snow_white_and_the_huntsman" .
+
+<http://www.wikidata.org/entity/Q62721520> a ex:Movie ;
+    rdfs:label "1917"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 10 ;
+    ex:directorName "Sam Mendes" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 7 ;
+    ex:hasGenre "drama film",
+        "war film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/1917_2019" .
+
+<http://www.wikidata.org/entity/Q63246568> a ex:Movie ;
+    rdfs:label "Portrait of a Lady on Fire"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 5 ;
+    ex:directorName "Céline Sciamma" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 4 ;
+    ex:hasGenre "LGBTQ-related film",
+        "drama film",
+        "historical film",
+        "romance film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/portrait_of_a_lady_on_fire" .
+
+<http://www.wikidata.org/entity/Q65058737> a ex:Movie ;
+    rdfs:label "Richard Jewell"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 22 ;
+    ex:directorName "Clint Eastwood" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 1 ;
+    ex:hasGenre "biographical film",
+        "crime film",
+        "drama film",
+        "thriller film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/richard_jewell" .
+
+<http://www.wikidata.org/entity/Q651060> a ex:Movie ;
+    rdfs:label "Rock of Ages"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 1 ;
+    ex:directorName "Adam Shankman" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "LGBTQ-related film",
+        "comedy drama",
+        "drama film",
+        "musical film",
+        "romantic comedy" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/rock_of_ages_2012" .
+
+<http://www.wikidata.org/entity/Q669628> a ex:Movie ;
+    rdfs:label "Sky Captain and the World of Tomorrow"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Kerry Conran" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "adventure film",
+        "alternate history film",
+        "dieselpunk",
+        "science fiction film",
+        "speculative fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/sky_captain" .
+
+<http://www.wikidata.org/entity/Q673195> a ex:Movie ;
+    rdfs:label "Solaris"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 14 ;
+    ex:directorName "Steven Soderbergh" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "adventure film",
+        "arthouse science fiction film",
+        "drama film",
+        "mystery film",
+        "psychological drama film",
+        "romance film",
+        "science fiction film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/solaris" .
+
+<http://www.wikidata.org/entity/Q675937> a ex:Movie ;
+    rdfs:label "Sideways"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 5 ;
+    ex:directorName "Alexander Payne" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 2 ;
+    ex:hasGenre "buddy film",
+        "comedy drama",
+        "drama film",
+        "romantic comedy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/sideways" .
+
+<http://www.wikidata.org/entity/Q739502> a ex:Movie ;
+    rdfs:label "Sex and the City 2"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 3 ;
+    ex:directorName "Michael Patrick King" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "LGBTQ-related film",
+        "comedy drama",
+        "female buddy film",
+        "romantic comedy",
+        "sex comedy" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/sex_and_the_city_2" .
+
+<http://www.wikidata.org/entity/Q753899> a ex:Movie ;
+    rdfs:label "Scott Pilgrim vs. the World"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Edgar Wright" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "LGBTQ-related film",
+        "absurdist fiction",
+        "action comedy film",
+        "action film",
+        "comedy film",
+        "fantasy film",
+        "magic realist film",
+        "romantic comedy" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/scott_pilgrims_vs_the_world" .
+
+<http://www.wikidata.org/entity/Q858724> a ex:Movie ;
+    rdfs:label "Shaun of the Dead"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Edgar Wright" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "buddy film",
+        "comedy film",
+        "horror film",
+        "parody film",
+        "romantic comedy",
+        "zombie comedy",
+        "zombie film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/shaun_of_the_dead" .
+
+<http://www.wikidata.org/entity/Q858842> a ex:Movie ;
+    rdfs:label "RED"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 0 ;
+    ex:directorName "Robert Schwentke" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 0 ;
+    ex:hasGenre "action film",
+        "comedy film",
+        "crime thriller film",
+        "spy film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/red" .
+
+<http://www.wikidata.org/entity/Q909445> a ex:Movie ;
+    rdfs:label "Shame"@en ;
+    ex:directorAwardsNeg 0 ;
+    ex:directorAwardsPos 9 ;
+    ex:directorName "Steve McQueen" ;
+    ex:filmAwardsNeg 0 ;
+    ex:filmAwardsPos 2 ;
+    ex:hasGenre "drama film",
+        "erotic film" ;
+    ex:hasNegAward 0 ;
+    ex:rtlink "m/shame_2011" .
+
