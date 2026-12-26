@@ -39,7 +39,7 @@ src/
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/balzs09/RottenTomatoesReviewer.git](https://github.com/balzs09/RottenTomatoesReviewer.git)
+   git clone https://github.com/balzs09/RottenTomatoesReviewer.git
    cd RottenTomatoesReviewer
    ```
 2. Create and activate a virtual environment:
