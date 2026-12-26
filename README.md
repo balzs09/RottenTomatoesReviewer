@@ -1,37 +1,60 @@
-# Tudásgráffal támogatott Rotten Tomatoes filmkritika-elemzés
+# RottenTomatoesReviewer
 
-Gépi tanulási és szemantikus webes projekt, amely Rotten Tomatoes filmkritikákat osztályozza, valamint filmszintű Tomatometer-értékeket becsül lexikografikus alapmodell, TF-IDF logisztikus regresszió, illetve Wikidata SPARQL-lekérdezésekből épített lokális RDF tudásgráfra épülő hibrid modell segítségével.
+An end-to-end machine learning and semantic web project that classifies **Rotten Tomatoes** critic reviews and predicts movie-level **Tomatometer** scores. It compares three approaches: a lexicon-based baseline, a TF-IDF logistic regression model, and a hybrid model enriched with a local **RDF knowledge graph** built via **Wikidata SPARQL** queries.
 
-## Projektsruktúra
+## Project Structure
 
-* `data/` – Adatfájlok és a szemantikus tudásgráf:
-  * `rt_sample.csv` – A 150 legtöbb kritikával rendelkező filmre szűrt mintaadathalmaz
-  * `movies_knowledge_graph.ttl` – A Wikidatáról SPARQL-lekérdezésekkel kinyert metaadatokat tartalmazó lokális RDF tudásgráf
-* `src/` – Forráskódok:
-  * `main.py` – A modellek tanítását és kiértékelését futtató belépési pont
-  * `preprocess/preprocess.py` – Adattisztítás és a Kaggle táblák összekapcsolása
-  * `sparql/wikidata_enricher.py` – Wikidata SPARQL lekérdezés
-  * `sparql/rdf_builder.py` – Az RDF tudásgráf felépítése és mentése (`.ttl`)
-  * `models/baselines/lexicon_baseline.py` – Lexikografikus alapmodell
-  * `models/baselines/ml_baseline.py` – TF-IDF alapú logisztikus regressziós modell
-  * `models/hybrid.py` – Az RDF tudásgráf jellemzőit integráló hibrid modell
-  * `evaluator/evaluator.py` – Modellek kiértékelése
-  
-## Telepítés
+```text
+data/
+├── rt_sample.csv                # Filtered sample dataset (top 150 most-reviewed movies)
+└── movies_knowledge_graph.ttl   # Local RDF knowledge graph enriched with Wikidata metadata
 
-```bash
-python -m venv .venv
-source .venv/bin/activate  # Windows esetén: .venv\Scripts\activate
-pip install pandas numpy scikit-learn rdflib SPARQLWrapper
+src/
+├── main.py                      # Entry point for training and evaluating all models
+├── preprocess/
+│   └── preprocess.py            # Data cleaning and joining of raw Kaggle tables
+├── sparql/
+│   ├── wikidata_enricher.py     # Wikidata SPARQL query logic
+│   └── rdf_builder.py           # Builds and saves the local RDF graph (.ttl)
+├── models/
+│   ├── baselines/
+│   │   ├── lexicon_baseline.py  # Lexicon-based baseline model
+│   │   └── ml_baseline.py       # TF-IDF + Logistic Regression baseline
+│   └── hybrid.py                # Hybrid model integrating RDF knowledge graph features
+└── evaluator/
+    └── evaluator.py             # Model evaluation and comparison
 ```
-## Futtatás
 
-1. A nyers `rotten_tomatoes_movies.csv` és `rotten_tomatoes_critic_reviews.csv` fájlokat a [Kaggle Rotten Tomatoes](https://www.kaggle.com/datasets/stefanoleone992/rotten-tomatoes-movies-and-critic-reviews-dataset) adathalmazból kell a `data/` mappába helyezni.
-2. A 150 filmre szűrt mintaadathalmaz (`data/rt_sample.csv`) előállítása:
+## Tech Stack
+
+* **Language:** Python
+* **Data & ML:** `pandas`, `numpy`, `scikit-learn`
+* **Semantic Web & Knowledge Graph:** `rdflib`, `SPARQLWrapper` (Wikidata)
+
+## Getting Started
+
+### Prerequisites
+* **Python** (3.10+ recommended)
+
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/balzs09/RottenTomatoesReviewer.git](https://github.com/balzs09/RottenTomatoesReviewer.git)
+   cd RottenTomatoesReviewer
+   ```
+2. Create and activate a virtual environment:
+   ```bash
+   python -m venv .venv
+   source .venv/bin/activate   # On Windows: .venv\Scripts\activate
+   ```
+3. Install dependencies:
+   ```bash
+   pip install pandas numpy scikit-learn rdflib SPARQLWrapper
+   ```
+
+### Running the Project
+Since the preprocessed sample dataset (`data/rt_sample.csv`) and the local RDF knowledge graph (`data/movies_knowledge_graph.ttl`) are already included in the repository, you can run the training and evaluation directly:
+
 ```bash
-python src/preprocess/preprocess.py
-```
-3. A modellek futtatása és kiértékelése:
-```bash
-python src/main
+python src/main.py
 ```
